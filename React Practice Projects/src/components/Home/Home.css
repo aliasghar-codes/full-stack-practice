@@ -1,0 +1,27 @@
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 80vh;
+}
+
+.home-right img {
+    width: 45vw;
+}
+
+.home-left {
+    width: 40vw;
+}
+
+.home-left p {
+    color: rgb(78, 78, 78);
+    margin: 2rem 0;
+}
+
+.home-left span {
+    color: var(--color-secondary);
+}
+
+.home-left span:last-child {
+    color: var(--color-primary);
+}

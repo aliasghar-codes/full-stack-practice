@@ -1,0 +1,19 @@
+.star-container{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.active{
+    color: rgb(255, 208, 0);
+}
+
+.inactive{
+    color: black;
+}
+
+.star-container svg{
+    cursor: pointer;
+    font-size: 4rem;
+}

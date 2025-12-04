@@ -1,0 +1,66 @@
+.projects-container {
+    margin-top: 5rem;
+    font-size: 2rem;
+    display: grid;
+    height: 80vh;
+    grid-template-columns: auto auto auto auto;
+}
+
+.projects-link-styles {
+    color: var(--color-primary);
+    position: relative;
+}
+.projects-link-styles:hover {
+    color: #9b54ff;
+}
+
+.projects-link-styles::before {
+    content: "";
+    width: 50%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.projects-link-styles::after {
+    content: "";
+    width: 50%;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.projects-link-styles:hover::before {
+    animation-name: link-animation;
+    animation-timing-function: linear;
+    animation-duration: .4s;
+    animation-fill-mode: both;
+}
+
+.projects-link-styles:hover::after {
+    animation-name: link-animation;
+    animation-timing-function: linear;
+    animation-duration: .5s;
+    animation-fill-mode: both;
+}
+
+@keyframes link-animation {
+    0%{
+        width: 50%;
+        opacity: 1;
+    }
+
+    50%{
+        color: #BC8DFF;
+        width: 25%;
+        opacity: .5;
+    }
+
+    100%{
+        width: 0%;
+        opacity: 0;
+    }
+
+}

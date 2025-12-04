@@ -1,0 +1,31 @@
+.color-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    height: 80vh;
+}
+
+.buttons {
+    position: absolute;
+    top: 5%;
+}
+
+.buttons button {
+    padding: 1rem 3rem;
+    border-radius: 3px;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    margin-right: 1rem;
+}
+
+.color-container h3 {
+    font-size: 3rem;
+    -webkit-text-stroke: 2px white;
+}
+.color-container h1 {
+    font-size: 4.2rem;
+    -webkit-text-stroke: 2px white;
+}
